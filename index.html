@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tank Battle Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="settings" class="settings-container">
+        <h1>坦克大战</h1>
+        <div class="setting-group">
+            <label for="targetScore">目标分数:</label>
+            <input type="number" id="targetScore" value="2000" min="500" max="10000" step="100">
+            <div id="scoreError" class="error-message"></div>
+        </div>
+        <button id="startGame">开始游戏</button>
+    </div>
+    <div class="game-container" style="display:none">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div class="score">Score: <span id="score">0</span></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
